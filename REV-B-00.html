@@ -1,216 +1,119 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
 <title>REV-B-00 · Masque Bleu · V.A.L.E.U.R©</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--M:#1D5F8A;--or:#C9A84C;--or-bd:rgba(201,168,76,.35);--or-bg:rgba(201,168,76,.1);
-  --ch:linear-gradient(90deg,#B5312A,#C4581F,#B8930A,#2D7A4F,#1D5F8A,#5C3280,#7A3594);--mch:linear-gradient(90deg,#1D5F8A,#C9A84C);
-  --fond:#FFF;--cr:#FAF8F4;--cr2:#F4F0E8;--tx:#1A1714;--tx2:#4A4138;--tx3:#8C8278;--fi:#DDD8CF;
-  --fs:'Cormorant Garamond',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;}
+:root{--M:#1D5F8A;--or:#C5960C;--or-bd:rgba(197,150,12,.35);--or-bg:rgba(197,150,12,.1);--fond:#fff;--cr:#FAF8F4;--cr2:#F5F1EB;--tx:#1E1916;--tx2:#52473F;--tx3:#8C8278;--fi:#D8D2C8;--ch:linear-gradient(90deg,#B5312A,#C4581F,#B8930A,#2D7A4F,#1D5F8A,#5C3280,#7A3594);--fs:'Cormorant Garamond',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-@media print{@page{size:A4;margin:0}body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .page{page-break-after:always}.page:last-child{page-break-after:avoid}}
-body{background:#E5E1D9;font-family:var(--fb);font-weight:300;color:var(--tx);-webkit-font-smoothing:antialiased}
-.page{width:210mm;min-height:297mm;margin:6mm auto;background:var(--fond);display:flex;flex-direction:column;box-shadow:0 3px 32px rgba(0,0,0,.16)}
-.bande{height:3mm;flex-shrink:0;background:var(--M)}
-.bande-p2{height:3mm;flex-shrink:0;background:var(--mch)}
-.entete{flex-shrink:0;height:22mm;padding:0 13mm;display:flex;align-items:center;justify-content:space-between;border-bottom:.5pt solid var(--fi)}
-.eh-g{display:flex;flex-direction:column;gap:2px}
-.eh-fam{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--tx3)}
-.eh-nom{font-family:var(--fs);font-size:17pt;font-weight:400;color:var(--tx);line-height:1;letter-spacing:-.3px}
-.eh-nom span{color:var(--M);font-style:italic}
-.eh-peur{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx3)}
-.eh-d{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
-.eh-logo{font-family:var(--fs);font-size:10pt;font-weight:600;letter-spacing:3px;color:var(--or);text-transform:uppercase}
-.eh-logo sup{font-size:6pt;vertical-align:super}
-.eh-code{font-size:7pt;letter-spacing:2px;text-transform:uppercase;color:var(--M);border:1pt solid var(--M);padding:2px 7px;opacity:.75}
-.corps{flex:1;display:flex;flex-direction:column;padding:0 13mm;min-height:0}
-.spc{flex:1}
+@media print{@page{size:A4;margin:0}body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}.fiche{page-break-after:avoid}}
+body{background:#E8E4DC;font-family:var(--fb);font-weight:300;color:var(--tx);-webkit-font-smoothing:antialiased}
+.fiche{width:210mm;min-height:297mm;margin:8mm auto;background:var(--fond);display:flex;flex-direction:column;box-shadow:0 4px 40px rgba(0,0,0,.18)}
+.z1b{height:3mm;background:var(--M);flex-shrink:0}
+.z1h{flex-shrink:0;height:24mm;padding:0 14mm;display:flex;align-items:center;justify-content:space-between;border-bottom:.5pt solid var(--fi)}
+.h-g{display:flex;flex-direction:column;gap:2px}
+.h-fam{font-size:7pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--tx3)}
+.h-nom{font-family:var(--fs);font-size:18pt;font-weight:400;color:var(--tx);line-height:1;letter-spacing:-.3px}
+.h-nom span{color:var(--M);font-style:italic}
+.h-peur{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx3);margin-top:1px}
+.h-d{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.h-logo{font-family:var(--fs);font-size:11pt;font-weight:600;letter-spacing:3px;color:var(--or);text-transform:uppercase}
+.h-logo sup{font-size:6pt;vertical-align:super}
+.h-code{font-size:7pt;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--M);background:rgba(0,0,0,.04);border:1pt solid var(--M);padding:2px 8px;opacity:.8}
+.corps{flex:1;display:flex;flex-direction:column;padding:0 14mm;min-height:0}
 .fi{height:.5pt;background:var(--fi);flex-shrink:0}
-.slbl{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--M);margin:4.5mm 0 2.5mm;flex-shrink:0}
-.accroche{flex-shrink:0;background:var(--cr);margin:5mm -13mm 0;padding:5mm 13mm;border-left:2.5pt solid var(--M)}
-.accroche p{font-family:var(--fs);font-size:10.5pt;font-style:italic;font-weight:300;color:var(--tx);line-height:1.65}
-.accroche p em{font-style:normal;color:var(--M);font-weight:400}
-.accroche p strong{font-style:normal;font-weight:500;color:var(--tx)}
-.voix{flex-shrink:0;margin:3.5mm 0;padding:3mm 8mm;background:rgba(0,0,0,.02);border-left:1.5pt dashed var(--fi)}
-.voix p{font-family:var(--fs);font-size:9.5pt;font-style:italic;color:var(--tx2);line-height:1.6}
-.construction p{font-size:8.5pt;font-weight:300;color:var(--tx2);line-height:1.7;flex-shrink:0}
-.beh-grid{display:flex;flex-direction:column;flex-shrink:0}
-.beh{font-size:8pt;font-weight:300;color:var(--tx2);line-height:1.6;padding:1.5mm 0 1.5mm 8mm;position:relative;border-bottom:.5pt solid var(--fi)}
-.beh:last-child{border-bottom:none}
-.beh::before{content:'›';position:absolute;left:1mm;color:var(--M);font-size:10pt;line-height:1.4}
-.couts{flex-shrink:0}
-.cout{font-size:8pt;font-weight:300;color:var(--tx2);line-height:1.6;padding:1.5mm 0 1.5mm 8mm;position:relative;border-bottom:.5pt solid var(--fi)}
-.cout:last-child{border-bottom:none}
-.cout::before{content:'—';position:absolute;left:0;color:var(--tx3)}
-.force{flex-shrink:0;background:linear-gradient(135deg,rgba(201,168,76,.08),rgba(201,168,76,.03));border-left:2.5pt solid var(--or);margin:5mm -13mm 0;padding:5mm 13mm}
-.force-titre{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--or);margin-bottom:3mm}
-.force p{font-family:var(--fs);font-size:10pt;font-weight:300;color:var(--tx);line-height:1.65;font-style:italic}
-
-/* ── DÉFIS VOIR — espacement strict et homogène ── */
-.defis-wrap{display:flex;flex-direction:column;flex-shrink:0;margin-top:2mm}
-.defi{
-  display:grid;
-  grid-template-columns:10mm 1fr;
-  grid-template-rows:auto auto auto;
-  column-gap:5mm;
-  padding:3.5mm 0;
-  border-bottom:.5pt solid var(--fi);
-  flex-shrink:0;
-}
-.defi:last-child{border-bottom:none}
-.defi-num{
-  grid-column:1;grid-row:1/4;
-  font-family:var(--fs);font-size:22pt;font-weight:300;color:var(--M);
-  line-height:1;padding-top:1mm;
-  opacity:.55;
-}
-.defi-titre{
-  grid-column:2;grid-row:1;
-  font-size:8.5pt;font-weight:500;color:var(--tx);
-  padding-bottom:1.5mm;
-}
-.defi-texte{
-  grid-column:2;grid-row:2;
-  font-size:7.5pt;font-weight:300;color:var(--tx2);line-height:1.6;
-  padding-bottom:1.5mm;
-}
-.defi-texte em{font-style:italic;color:var(--tx)}
-.defi-note{
-  grid-column:2;grid-row:3;
-  font-size:7.5pt;font-weight:300;color:var(--tx3);
-  font-style:italic;line-height:1.5;
-  padding-bottom:2mm;
-}
-/* Lignes de réponse — hauteur et largeur strictement identiques */
-.reponse-wrap{
-  grid-column:2;grid-row:4;
-  display:flex;flex-direction:column;
-  gap:0;
-}
-.defi{grid-template-rows:auto auto auto auto}
-.rl-label{
-  font-size:6.5pt;letter-spacing:1.5px;text-transform:uppercase;
-  color:var(--tx3);margin-bottom:1.5mm;margin-top:1mm;
-}
-.rl{
-  height:5.5mm;
-  border-bottom:.5pt solid var(--fi);
-  width:100%;
-  display:block;
-}
-
-.intro-voir{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx3);line-height:1.5;margin-bottom:3mm;flex-shrink:0}
-.z9{flex-shrink:0;padding:2.5mm 13mm;margin:0 -13mm;border-top:.5pt solid var(--fi);display:flex;align-items:center;gap:8px}
+.slabel{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--M);margin:6mm 0 3mm;flex-shrink:0}
+.z2{flex-shrink:0;background:var(--cr);margin:6mm -14mm 0;padding:6mm 14mm;border-left:2.5pt solid var(--M)}
+.z2 p{font-family:var(--fs);font-size:10.5pt;font-style:italic;font-weight:300;color:var(--tx);line-height:1.65}
+.z2 p em{font-style:normal;color:var(--M);font-weight:400}
+.z2 p strong{font-style:normal;font-weight:500;color:var(--tx)}
+.z3{flex-shrink:0;text-align:center;padding:5mm 8mm;position:relative}
+.z3::before,.z3::after{content:'';position:absolute;left:50%;transform:translateX(-50%);width:28mm;height:.5pt;background:var(--fi)}
+.z3::before{top:0}.z3::after{bottom:0}
+.z3 p{font-family:var(--fs);font-size:12pt;font-weight:500;color:var(--M);line-height:1.45;letter-spacing:-.2px}
+.z4{flex-shrink:0;padding:5mm 0}
+.z4 p{font-size:8.5pt;font-weight:300;color:var(--tx2);line-height:1.65}
+.z4 p em{font-style:italic;color:var(--tx)}
+.z4 p strong{font-weight:500;color:var(--tx)}
+.scenes{display:flex;gap:5mm;margin-top:3mm}
+.scene{flex:1;background:var(--cr2);padding:4mm;border-top:1.5pt solid var(--M)}
+.sc-titre{font-size:7.5pt;font-weight:500;color:var(--M);margin-bottom:3mm;letter-spacing:.3px}
+.scene p{font-size:8pt;color:var(--tx2);line-height:1.6}
+.scene p em{font-style:italic;color:var(--tx)}
+.scene p strong{font-weight:500;color:var(--tx)}
+.z5{flex-shrink:0;background:var(--cr2);margin:0 -14mm;padding:5mm 14mm}
+.z5 p{font-size:8.5pt;font-weight:300;color:var(--tx2);line-height:1.7}
+.z5-src{font-size:6.5pt;color:var(--tx3);letter-spacing:.5px;margin-top:3mm}
+.couts{list-style:none;margin-top:2mm}
+.couts li{font-size:8pt;color:var(--tx2);line-height:1.6;padding:1mm 0 1mm 8mm;position:relative;border-bottom:.5pt solid var(--fi)}
+.couts li:last-child{border-bottom:none}
+.couts li::before{content:'—';position:absolute;left:0;color:var(--M);font-weight:400}
+.z6{flex-shrink:0;border:.75pt solid var(--or-bd);background:var(--or-bg);padding:4mm 6mm;margin:5mm 0}
+.z6-t{font-size:7pt;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--or);margin-bottom:3mm}
+.z6 p{font-size:8.5pt;font-weight:300;color:var(--tx);line-height:1.6}
+.z6 p strong{font-weight:500}
+.z6-d{font-size:7pt;color:var(--tx3);font-style:italic;margin-top:2mm}
+.z7{flex-shrink:0;padding:4mm 0 5mm}
+.z7q{font-family:var(--fs);font-size:8.5pt;font-style:italic;color:var(--tx2);margin-bottom:2mm;display:block}
+.reglures{display:flex;flex-direction:column;margin-bottom:4mm}
+.rl{height:6mm;border-bottom:.5pt solid var(--fi)}
+.spc{flex:1}
+.z9{flex-shrink:0;padding:2.5mm 14mm;margin:0 -14mm;border-top:.5pt solid var(--fi);display:flex;align-items:center;gap:8px}
 .z9-lab{font-size:6.5pt;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--tx3);flex-shrink:0}
 .z9-arr{font-size:7pt;color:var(--M)}
 .z9-txt{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx2)}
-.z9-txt a{color:var(--M);text-decoration:none}
 .chroma{height:3mm;background:var(--ch);flex-shrink:0}
 </style>
 </head>
 <body>
-
-<!-- ══ PAGE 1 — LE MASQUE ══ -->
-<div class="page">
-  <div class="bande"></div>
-  <div class="entete">
-    <div class="eh-g">
-      <div class="eh-fam">REV · Révélation · Séance 1</div>
-      <div class="eh-nom">Masque <span>Bleu</span></div>
-      <div class="eh-peur">La peur de l'impuissance et la perte de maîtrise</div>
+<div class="fiche">
+  <div class="z1b"></div>
+  <div class="z1h">
+    <div class="h-g">
+      <div class="h-fam">Famille REV · Révélation · Séance 1–2</div>
+      <div class="h-nom">Masque <span>Bleu</span></div>
+      <div class="h-peur">La peur de l'impuissance et la perte de maîtrise</div>
     </div>
-    <div class="eh-d">
-      <div class="eh-logo">V.A.L.E.U.R<sup>©</sup></div>
-      <div class="eh-code">REV-B-00 · p.1/2</div>
+    <div class="h-d">
+      <div class="h-logo">V.A.L.E.U.R<sup>©</sup></div>
+      <div class="h-code">REV-B-00</div>
     </div>
   </div>
   <div class="corps">
-    <div class="accroche"><p>Vous êtes de ceux qui font les choses <strong>bien</strong> — souvent mieux que les autres, et vous le savez. Déléguer est un effort réel. Regarder quelqu'un s'y prendre différemment est inconfortable. Non pas parce que vous êtes arrogant·e — mais parce que <em>perdre le contrôle, c'est vous exposer à un sentiment que vous ne tolérez pas.</em><br><br>Ce sentiment a un nom : l'impuissance. Et votre masque a décidé, il y a longtemps, que vous n'y seriez jamais soumis·e.<br><br>Ce que vous ne voyez pas toujours : <strong>cette maîtrise vous épuise autant qu'elle vous rassure.</strong> Et sous cette armure, il y a quelqu'un qui aimerait, parfois, pouvoir s'appuyer sur quelqu'un d'autre.</p></div>
-    <div class="voix"><p>« Si je ne le surveille pas, ça va partir dans le mauvais sens.<br>Les autres ne voient pas les détails comme moi.<br>Je ne peux pas me permettre que ça rate. »</p></div>
+    <div class="z2"><p>Vous êtes de ceux qui font les choses <strong>bien</strong> — souvent mieux que les autres, et vous le savez. Déléguer est un effort réel. Regarder quelqu'un s'y prendre différemment est inconfortable. Non pas parce que vous êtes arrogant·e — mais parce que <em>perdre le contrôle, c'est vous exposer à un sentiment que vous ne tolérez pas.</em><br><br>Ce sentiment a un nom : l'impuissance. Et votre masque a décidé, il y a longtemps, que vous n'y seriez jamais soumis·e.<br><br>Ce que vous ne voyez pas toujours : <strong>cette maîtrise vous épuise autant qu'elle vous rassure.</strong> Et sous cette armure, il y a quelqu'un qui aimerait, parfois, pouvoir s'appuyer sur quelqu'un d'autre.</p></div>
+    <div class="z3"><p>« Si je ne le surveille pas, ça va partir dans le mauvais sens.<br>Les autres ne voient pas les détails comme moi.<br>Je ne peux pas me permettre que ça rate. »</p></div>
+    <div class="slabel">Ce que ce masque vous coûte</div>
     <div class="fi"></div>
-    <div class="slbl">Comment ce masque s'est construit</div>
-    <div class="construction"><p>À un moment de votre histoire, quelque chose a échappé à votre contrôle — et ça a été dévastateur. Peut-être une situation chaotique dans laquelle vous avez dû prendre les rênes pour que ça ne s'effondre pas. Peut-être qu'on vous a appris que les autres n'étaient pas fiables, que la faiblesse coûtait cher, que tenir était la seule façon de survivre. Votre nature authentique a alors construit une armure : toujours maîtriser. Ne jamais fléchir. Être celui ou celle sur qui on peut compter — quoi qu'il en coûte.</p></div>
-    <div class="fi"></div>
-    <div class="slbl">Comportements caractéristiques</div>
-    <div class="beh-grid"><div class="beh">Vérifier le travail des autres — même quand vous avez délégué</div><div class="beh">Ne jamais vraiment vous reposer — il y a toujours quelque chose à gérer, à vérifier</div><div class="beh">Avoir du mal à recevoir de l'aide sans corriger intérieurement la façon dont elle est donnée</div><div class="beh">Sentir une tension physique quand quelque chose échappe à votre regard</div></div>
-    <div class="fi" style="margin-top:2.5mm"></div>
-    <div class="slbl">Ce que ce masque vous coûte</div>
-    <div class="couts"><div class="cout">Vous portez une fatigue de tout devoir tenir — sans pouvoir vraiment vous reposer</div><div class="cout">Vos proches et collègues se sentent parfois sous tutelle, sans comprendre pourquoi</div><div class="cout">Vous êtes souvent seul·e dans votre exigence — et cette solitude est réelle</div><div class="cout">Vous avez du mal à recevoir de l'aide — l'accepter, c'est admettre que vous ne suffisez pas</div></div>
-    <div class="spc"></div>
-    <div class="z9">
-      <span class="z9-lab">Suite</span>
-      <span class="z9-arr">→</span>
-      <span class="z9-txt">Page 2 · La force derrière votre masque et les 3 premiers défis VOIR</span>
+    <ul class="couts"><li>Vous portez une fatigue de tout devoir tenir — sans pouvoir vraiment vous reposer</li><li>Vos proches et collègues se sentent parfois sous tutelle, sans comprendre pourquoi</li><li>Vous êtes souvent seul·e dans votre exigence — et cette solitude est réelle</li><li>Vous avez du mal à recevoir de l'aide — l'accepter, c'est admettre que vous ne suffisez pas</li></ul>
+    <div class="fi" style="margin-top:4mm"></div>
+    <div class="z5">
+      <div class="slabel" style="margin-top:0;margin-bottom:3mm">Ce que vous avez construit — et pourquoi</div>
+      <p>À un moment de votre histoire, quelque chose a échappé à votre contrôle — et ça a été dévastateur. Peut-être une situation chaotique dans laquelle vous avez dû prendre les rênes pour que ça ne s'effondre pas. Peut-être qu'on vous a appris que les autres n'étaient pas fiables, que la faiblesse coûtait cher, que tenir était la seule façon de survivre. Votre nature authentique a alors construit une a</p>
+      <div class="z5-src">Source : LOC · Rotter, 1966 · NPI · Raskin, 1979</div>
     </div>
-  </div>
-  <div class="chroma"></div>
-</div>
-
-<!-- ══ PAGE 2 — L'ESPOIR ET L'ACTION ══ -->
-<div class="page">
-  <div class="bande-p2"></div>
-  <div class="entete">
-    <div class="eh-g">
-      <div class="eh-fam">REV · Activation · Étape VOIR</div>
-      <div class="eh-nom">Masque <span>Bleu</span> · <span style="color:var(--or);font-style:italic">Ce qui est en vous</span></div>
-      <div class="eh-peur">La force libérée derrière l'impuissance et la perte de maîtrise</div>
+    <div class="z6">
+      <div class="z6-t">Mission de la semaine · Étape UNIFIER</div>
+      <p>L'étape UNIFIER est centrale pour vous : réconcilier la part qui a besoin de contrôle pour se sentir en sécurité, avec celle qui aspire à se reposer, à recevoir, à faire confiance.</p>
+      <div class="z6-d">5 minutes par jour · 7 jours</div>
     </div>
-    <div class="eh-d">
-      <div class="eh-logo">V.A.L.E.U.R<sup>©</sup></div>
-      <div class="eh-code">REV-B-00 · p.2/2</div>
+    <div class="z7">
+      <div class="slabel" style="margin:0 0 3mm">Votre espace</div>
+      <span class="z7q">Ce que j'ai reconnu en lisant cette fiche :</span>
+      <div class="reglures"><div class="rl"></div><div class="rl"></div><div class="rl"></div></div>
+      <span class="z7q">La force que j'aperçois derrière ce masque :</span>
+      <div class="reglures"><div class="rl"></div><div class="rl"></div><div class="rl"></div></div>
     </div>
-  </div>
-  <div class="corps">
-    <div class="force">
-      <div class="force-titre">Ce qui dort derrière ce masque</div>
-      <p>Sous ce masque vit quelqu'un d'un leadership authentique, d'une capacité à tenir et à inspirer qui est réelle — pas construite par peur. Quand ce masque s'assouplira, vous découvrirez qu'on peut être fort·e ET recevoir de l'aide. Que la confiance n'est pas une naïveté mais une intelligence relationnelle. Que laisser l'autre faire à sa façon n'est pas une capitulation mais une libération.</p>
-    </div>
-    <div class="fi" style="margin-top:5mm"></div>
-    <div class="slbl">Votre mission cette semaine — 3 défis VOIR</div>
-    <div class="intro-voir">Observer sans juger, depuis le fauteuil du spectateur. La conscience précède le changement.</div>
-    <div class="defis-wrap"><div class="defi">
-  <div class="defi-num">1</div>
-  <div class="defi-titre">Observer les reprises de contrôle</div>
-  <div class="defi-texte">Repérez la prochaine fois que vous avez l'impulsion de vérifier le travail de quelqu'un ou de reprendre une tâche déléguée.</div>
-  <div class="defi-note">Notez&nbsp;: contexte, quelle peur précise était là. Ne résistez pas encore — observez.</div>
-  <div class="reponse-wrap">
-    <div class="rl-label">Ce que j'ai observé</div>
-    <div class="rl"></div>
-    <div class="rl"></div>
-  </div>
-</div><div class="defi">
-  <div class="defi-num">2</div>
-  <div class="defi-titre">Nommer le masque en temps réel</div>
-  <div class="defi-texte">Au moment de l'impulsion de reprendre la main&nbsp;: <em>« Mon masque Bleu vient de sentir quelque chose lui échapper. »</em></div>
-  <div class="defi-note">Cette identification crée l'espace nécessaire. L'action peut attendre.</div>
-  <div class="reponse-wrap">
-    <div class="rl-label">Ce que j'ai observé</div>
-    <div class="rl"></div>
-    <div class="rl"></div>
-  </div>
-</div><div class="defi">
-  <div class="defi-num">3</div>
-  <div class="defi-titre">Mesurer la fatigue de la vigilance</div>
-  <div class="defi-texte">Pendant 3 jours, notez les moments où vous sentez une tension physique parce que quelque chose échappe à votre contrôle.</div>
-  <div class="defi-note">Heure, contexte, intensité /10. Observer la fréquence sans intervenir.</div>
-  <div class="reponse-wrap">
-    <div class="rl-label">Ce que j'ai observé</div>
-    <div class="rl"></div>
-    <div class="rl"></div>
-  </div>
-</div></div>
     <div class="spc"></div>
     <div class="z9">
       <span class="z9-lab">Prochaine étape</span>
       <span class="z9-arr">→</span>
-      <span class="z9-txt"><a href="REV-I-00.html">Masque Indigo · La peur de l'échec et de ne pas être à la hauteur</a></span>
+      <span class="z9-txt">Masque Indigo — La peur de l'échec et de ne pas être à la hauteur</span>
     </div>
   </div>
   <div class="chroma"></div>
 </div>
-
-</body></html>
+</body>
+</html>

@@ -1,216 +1,119 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
 <title>REV-V-00 · Masque Vert · V.A.L.E.U.R©</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--M:#2D7A4F;--or:#C9A84C;--or-bd:rgba(201,168,76,.35);--or-bg:rgba(201,168,76,.1);
-  --ch:linear-gradient(90deg,#B5312A,#C4581F,#B8930A,#2D7A4F,#1D5F8A,#5C3280,#7A3594);--mch:linear-gradient(90deg,#2D7A4F,#C9A84C);
-  --fond:#FFF;--cr:#FAF8F4;--cr2:#F4F0E8;--tx:#1A1714;--tx2:#4A4138;--tx3:#8C8278;--fi:#DDD8CF;
-  --fs:'Cormorant Garamond',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;}
+:root{--M:#2D7A4F;--or:#C5960C;--or-bd:rgba(197,150,12,.35);--or-bg:rgba(197,150,12,.1);--fond:#fff;--cr:#FAF8F4;--cr2:#F5F1EB;--tx:#1E1916;--tx2:#52473F;--tx3:#8C8278;--fi:#D8D2C8;--ch:linear-gradient(90deg,#B5312A,#C4581F,#B8930A,#2D7A4F,#1D5F8A,#5C3280,#7A3594);--fs:'Cormorant Garamond',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-@media print{@page{size:A4;margin:0}body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .page{page-break-after:always}.page:last-child{page-break-after:avoid}}
-body{background:#E5E1D9;font-family:var(--fb);font-weight:300;color:var(--tx);-webkit-font-smoothing:antialiased}
-.page{width:210mm;min-height:297mm;margin:6mm auto;background:var(--fond);display:flex;flex-direction:column;box-shadow:0 3px 32px rgba(0,0,0,.16)}
-.bande{height:3mm;flex-shrink:0;background:var(--M)}
-.bande-p2{height:3mm;flex-shrink:0;background:var(--mch)}
-.entete{flex-shrink:0;height:22mm;padding:0 13mm;display:flex;align-items:center;justify-content:space-between;border-bottom:.5pt solid var(--fi)}
-.eh-g{display:flex;flex-direction:column;gap:2px}
-.eh-fam{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--tx3)}
-.eh-nom{font-family:var(--fs);font-size:17pt;font-weight:400;color:var(--tx);line-height:1;letter-spacing:-.3px}
-.eh-nom span{color:var(--M);font-style:italic}
-.eh-peur{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx3)}
-.eh-d{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
-.eh-logo{font-family:var(--fs);font-size:10pt;font-weight:600;letter-spacing:3px;color:var(--or);text-transform:uppercase}
-.eh-logo sup{font-size:6pt;vertical-align:super}
-.eh-code{font-size:7pt;letter-spacing:2px;text-transform:uppercase;color:var(--M);border:1pt solid var(--M);padding:2px 7px;opacity:.75}
-.corps{flex:1;display:flex;flex-direction:column;padding:0 13mm;min-height:0}
-.spc{flex:1}
+@media print{@page{size:A4;margin:0}body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}.fiche{page-break-after:avoid}}
+body{background:#E8E4DC;font-family:var(--fb);font-weight:300;color:var(--tx);-webkit-font-smoothing:antialiased}
+.fiche{width:210mm;min-height:297mm;margin:8mm auto;background:var(--fond);display:flex;flex-direction:column;box-shadow:0 4px 40px rgba(0,0,0,.18)}
+.z1b{height:3mm;background:var(--M);flex-shrink:0}
+.z1h{flex-shrink:0;height:24mm;padding:0 14mm;display:flex;align-items:center;justify-content:space-between;border-bottom:.5pt solid var(--fi)}
+.h-g{display:flex;flex-direction:column;gap:2px}
+.h-fam{font-size:7pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--tx3)}
+.h-nom{font-family:var(--fs);font-size:18pt;font-weight:400;color:var(--tx);line-height:1;letter-spacing:-.3px}
+.h-nom span{color:var(--M);font-style:italic}
+.h-peur{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx3);margin-top:1px}
+.h-d{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.h-logo{font-family:var(--fs);font-size:11pt;font-weight:600;letter-spacing:3px;color:var(--or);text-transform:uppercase}
+.h-logo sup{font-size:6pt;vertical-align:super}
+.h-code{font-size:7pt;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--M);background:rgba(0,0,0,.04);border:1pt solid var(--M);padding:2px 8px;opacity:.8}
+.corps{flex:1;display:flex;flex-direction:column;padding:0 14mm;min-height:0}
 .fi{height:.5pt;background:var(--fi);flex-shrink:0}
-.slbl{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--M);margin:4.5mm 0 2.5mm;flex-shrink:0}
-.accroche{flex-shrink:0;background:var(--cr);margin:5mm -13mm 0;padding:5mm 13mm;border-left:2.5pt solid var(--M)}
-.accroche p{font-family:var(--fs);font-size:10.5pt;font-style:italic;font-weight:300;color:var(--tx);line-height:1.65}
-.accroche p em{font-style:normal;color:var(--M);font-weight:400}
-.accroche p strong{font-style:normal;font-weight:500;color:var(--tx)}
-.voix{flex-shrink:0;margin:3.5mm 0;padding:3mm 8mm;background:rgba(0,0,0,.02);border-left:1.5pt dashed var(--fi)}
-.voix p{font-family:var(--fs);font-size:9.5pt;font-style:italic;color:var(--tx2);line-height:1.6}
-.construction p{font-size:8.5pt;font-weight:300;color:var(--tx2);line-height:1.7;flex-shrink:0}
-.beh-grid{display:flex;flex-direction:column;flex-shrink:0}
-.beh{font-size:8pt;font-weight:300;color:var(--tx2);line-height:1.6;padding:1.5mm 0 1.5mm 8mm;position:relative;border-bottom:.5pt solid var(--fi)}
-.beh:last-child{border-bottom:none}
-.beh::before{content:'›';position:absolute;left:1mm;color:var(--M);font-size:10pt;line-height:1.4}
-.couts{flex-shrink:0}
-.cout{font-size:8pt;font-weight:300;color:var(--tx2);line-height:1.6;padding:1.5mm 0 1.5mm 8mm;position:relative;border-bottom:.5pt solid var(--fi)}
-.cout:last-child{border-bottom:none}
-.cout::before{content:'—';position:absolute;left:0;color:var(--tx3)}
-.force{flex-shrink:0;background:linear-gradient(135deg,rgba(201,168,76,.08),rgba(201,168,76,.03));border-left:2.5pt solid var(--or);margin:5mm -13mm 0;padding:5mm 13mm}
-.force-titre{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--or);margin-bottom:3mm}
-.force p{font-family:var(--fs);font-size:10pt;font-weight:300;color:var(--tx);line-height:1.65;font-style:italic}
-
-/* ── DÉFIS VOIR — espacement strict et homogène ── */
-.defis-wrap{display:flex;flex-direction:column;flex-shrink:0;margin-top:2mm}
-.defi{
-  display:grid;
-  grid-template-columns:10mm 1fr;
-  grid-template-rows:auto auto auto;
-  column-gap:5mm;
-  padding:3.5mm 0;
-  border-bottom:.5pt solid var(--fi);
-  flex-shrink:0;
-}
-.defi:last-child{border-bottom:none}
-.defi-num{
-  grid-column:1;grid-row:1/4;
-  font-family:var(--fs);font-size:22pt;font-weight:300;color:var(--M);
-  line-height:1;padding-top:1mm;
-  opacity:.55;
-}
-.defi-titre{
-  grid-column:2;grid-row:1;
-  font-size:8.5pt;font-weight:500;color:var(--tx);
-  padding-bottom:1.5mm;
-}
-.defi-texte{
-  grid-column:2;grid-row:2;
-  font-size:7.5pt;font-weight:300;color:var(--tx2);line-height:1.6;
-  padding-bottom:1.5mm;
-}
-.defi-texte em{font-style:italic;color:var(--tx)}
-.defi-note{
-  grid-column:2;grid-row:3;
-  font-size:7.5pt;font-weight:300;color:var(--tx3);
-  font-style:italic;line-height:1.5;
-  padding-bottom:2mm;
-}
-/* Lignes de réponse — hauteur et largeur strictement identiques */
-.reponse-wrap{
-  grid-column:2;grid-row:4;
-  display:flex;flex-direction:column;
-  gap:0;
-}
-.defi{grid-template-rows:auto auto auto auto}
-.rl-label{
-  font-size:6.5pt;letter-spacing:1.5px;text-transform:uppercase;
-  color:var(--tx3);margin-bottom:1.5mm;margin-top:1mm;
-}
-.rl{
-  height:5.5mm;
-  border-bottom:.5pt solid var(--fi);
-  width:100%;
-  display:block;
-}
-
-.intro-voir{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx3);line-height:1.5;margin-bottom:3mm;flex-shrink:0}
-.z9{flex-shrink:0;padding:2.5mm 13mm;margin:0 -13mm;border-top:.5pt solid var(--fi);display:flex;align-items:center;gap:8px}
+.slabel{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--M);margin:6mm 0 3mm;flex-shrink:0}
+.z2{flex-shrink:0;background:var(--cr);margin:6mm -14mm 0;padding:6mm 14mm;border-left:2.5pt solid var(--M)}
+.z2 p{font-family:var(--fs);font-size:10.5pt;font-style:italic;font-weight:300;color:var(--tx);line-height:1.65}
+.z2 p em{font-style:normal;color:var(--M);font-weight:400}
+.z2 p strong{font-style:normal;font-weight:500;color:var(--tx)}
+.z3{flex-shrink:0;text-align:center;padding:5mm 8mm;position:relative}
+.z3::before,.z3::after{content:'';position:absolute;left:50%;transform:translateX(-50%);width:28mm;height:.5pt;background:var(--fi)}
+.z3::before{top:0}.z3::after{bottom:0}
+.z3 p{font-family:var(--fs);font-size:12pt;font-weight:500;color:var(--M);line-height:1.45;letter-spacing:-.2px}
+.z4{flex-shrink:0;padding:5mm 0}
+.z4 p{font-size:8.5pt;font-weight:300;color:var(--tx2);line-height:1.65}
+.z4 p em{font-style:italic;color:var(--tx)}
+.z4 p strong{font-weight:500;color:var(--tx)}
+.scenes{display:flex;gap:5mm;margin-top:3mm}
+.scene{flex:1;background:var(--cr2);padding:4mm;border-top:1.5pt solid var(--M)}
+.sc-titre{font-size:7.5pt;font-weight:500;color:var(--M);margin-bottom:3mm;letter-spacing:.3px}
+.scene p{font-size:8pt;color:var(--tx2);line-height:1.6}
+.scene p em{font-style:italic;color:var(--tx)}
+.scene p strong{font-weight:500;color:var(--tx)}
+.z5{flex-shrink:0;background:var(--cr2);margin:0 -14mm;padding:5mm 14mm}
+.z5 p{font-size:8.5pt;font-weight:300;color:var(--tx2);line-height:1.7}
+.z5-src{font-size:6.5pt;color:var(--tx3);letter-spacing:.5px;margin-top:3mm}
+.couts{list-style:none;margin-top:2mm}
+.couts li{font-size:8pt;color:var(--tx2);line-height:1.6;padding:1mm 0 1mm 8mm;position:relative;border-bottom:.5pt solid var(--fi)}
+.couts li:last-child{border-bottom:none}
+.couts li::before{content:'—';position:absolute;left:0;color:var(--M);font-weight:400}
+.z6{flex-shrink:0;border:.75pt solid var(--or-bd);background:var(--or-bg);padding:4mm 6mm;margin:5mm 0}
+.z6-t{font-size:7pt;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--or);margin-bottom:3mm}
+.z6 p{font-size:8.5pt;font-weight:300;color:var(--tx);line-height:1.6}
+.z6 p strong{font-weight:500}
+.z6-d{font-size:7pt;color:var(--tx3);font-style:italic;margin-top:2mm}
+.z7{flex-shrink:0;padding:4mm 0 5mm}
+.z7q{font-family:var(--fs);font-size:8.5pt;font-style:italic;color:var(--tx2);margin-bottom:2mm;display:block}
+.reglures{display:flex;flex-direction:column;margin-bottom:4mm}
+.rl{height:6mm;border-bottom:.5pt solid var(--fi)}
+.spc{flex:1}
+.z9{flex-shrink:0;padding:2.5mm 14mm;margin:0 -14mm;border-top:.5pt solid var(--fi);display:flex;align-items:center;gap:8px}
 .z9-lab{font-size:6.5pt;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--tx3);flex-shrink:0}
 .z9-arr{font-size:7pt;color:var(--M)}
 .z9-txt{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx2)}
-.z9-txt a{color:var(--M);text-decoration:none}
 .chroma{height:3mm;background:var(--ch);flex-shrink:0}
 </style>
 </head>
 <body>
-
-<!-- ══ PAGE 1 — LE MASQUE ══ -->
-<div class="page">
-  <div class="bande"></div>
-  <div class="entete">
-    <div class="eh-g">
-      <div class="eh-fam">REV · Révélation · Séance 1</div>
-      <div class="eh-nom">Masque <span>Vert</span></div>
-      <div class="eh-peur">La peur de le rejet et l'abandon</div>
+<div class="fiche">
+  <div class="z1b"></div>
+  <div class="z1h">
+    <div class="h-g">
+      <div class="h-fam">Famille REV · Révélation · Séance 1–2</div>
+      <div class="h-nom">Masque <span>Vert</span></div>
+      <div class="h-peur">La peur de le rejet et l'abandon</div>
     </div>
-    <div class="eh-d">
-      <div class="eh-logo">V.A.L.E.U.R<sup>©</sup></div>
-      <div class="eh-code">REV-V-00 · p.1/2</div>
+    <div class="h-d">
+      <div class="h-logo">V.A.L.E.U.R<sup>©</sup></div>
+      <div class="h-code">REV-V-00</div>
     </div>
   </div>
   <div class="corps">
-    <div class="accroche"><p>Vous faites partie des personnes qui donnent beaucoup — souvent trop. Non par faiblesse, mais parce que quelque chose en vous a appris très tôt que <em>l'amour se méritait par ce qu'on fait, pas par ce qu'on est.</em><br><br>Vous avez développé un radar ultra-sensible aux humeurs des autres. Vous <strong>adaptez votre ton, vos mots, parfois votre personnalité entière</strong> selon la pièce dans laquelle vous entrez. Vous sentez les tensions que personne d'autre ne voit. Vous captez les changements avant qu'ils soient visibles.<br><br>Ce don est réel. Mais il vous coûte quelque chose d'essentiel : <em>vous-même.</em> À force de vous modeler sur les besoins des autres, vous avez perdu le contact avec les vôtres.</p></div>
-    <div class="voix"><p>« Si je réponds mal, il va se distancer.<br>Je dois trouver la formulation qui ne va pas l'éloigner.<br>Je ne peux pas me permettre de le perdre. »</p></div>
+    <div class="z2"><p>Vous faites partie des personnes qui donnent beaucoup — souvent trop. Non par faiblesse, mais parce que quelque chose en vous a appris très tôt que <em>l'amour se méritait par ce qu'on fait, pas par ce qu'on est.</em><br><br>Vous avez développé un radar ultra-sensible aux humeurs des autres. Vous <strong>adaptez votre ton, vos mots, parfois votre personnalité entière</strong> selon la pièce dans laquelle vous entrez. Vous sentez les tensions que personne d'autre ne voit. Vous captez les changements avant qu'ils soient visibles.<br><br>Ce don est réel. Mais il vous coûte quelque chose d'essentiel : <em>vous-même.</em> À force de vous modeler sur les besoins des autres, vous avez perdu le contact avec les vôtres.</p></div>
+    <div class="z3"><p>« Si je réponds mal, il va se distancer.<br>Je dois trouver la formulation qui ne va pas l'éloigner.<br>Je ne peux pas me permettre de le perdre. »</p></div>
+    <div class="slabel">Ce que ce masque vous coûte</div>
     <div class="fi"></div>
-    <div class="slbl">Comment ce masque s'est construit</div>
-    <div class="construction"><p>À un moment de votre histoire, vous avez appris que l'amour ne venait pas naturellement — qu'il se méritait. Peut-être que les personnes qui comptaient pour vous n'étaient pas constantes. Peut-être qu'être vous-même avait un coût relationnel. Votre nature authentique a alors créé une stratégie de survie relationnelle : s'adapter, s'effacer, donner plus que l'autre n'en demande — pour ne jamais risquer d'être quitté·e.</p></div>
-    <div class="fi"></div>
-    <div class="slbl">Comportements caractéristiques</div>
-    <div class="beh-grid"><div class="beh">Dire non déclenche une culpabilité intense — alors vous dites oui, et vous vous en voulez après</div><div class="beh">Vous devinez les besoins des autres avant d'avoir identifié les vôtres</div><div class="beh">Une réponse froide ou un silence suffit à vous déstabiliser pour des heures</div><div class="beh">Vous accumulez des frustrations en silence, jusqu'au point de rupture</div></div>
-    <div class="fi" style="margin-top:2.5mm"></div>
-    <div class="slbl">Ce que ce masque vous coûte</div>
-    <div class="couts"><div class="cout">Vous portez seul·e des tensions qui auraient dû être partagées — et la rancœur silencieuse qui s'accumule</div><div class="cout">Vous vous retrouvez dans des relations asymétriques : vous donnez plus que vous ne recevez</div><div class="cout">Un sentiment diffus de n'être jamais pleinement vous-même en présence des autres</div><div class="cout">Vous ne savez plus très bien ce que vous voulez, ce que vous pensez, ce qui vous plaît vraiment</div><div class="cout">L'explosion ou l'effondrement qui survient un jour, après trop longtemps à tout retenir</div></div>
-    <div class="spc"></div>
-    <div class="z9">
-      <span class="z9-lab">Suite</span>
-      <span class="z9-arr">→</span>
-      <span class="z9-txt">Page 2 · La force derrière votre masque et les 3 premiers défis VOIR</span>
+    <ul class="couts"><li>Vous portez seul·e des tensions qui auraient dû être partagées — et la rancœur silencieuse qui s'accumule</li><li>Vous vous retrouvez dans des relations asymétriques : vous donnez plus que vous ne recevez</li><li>Un sentiment diffus de n'être jamais pleinement vous-même en présence des autres</li><li>Vous ne savez plus très bien ce que vous voulez, ce que vous pensez, ce qui vous plaît vraiment</li><li>L'explosion ou l'effondrement qui survient un jour, après trop longtemps à tout retenir</li></ul>
+    <div class="fi" style="margin-top:4mm"></div>
+    <div class="z5">
+      <div class="slabel" style="margin-top:0;margin-bottom:3mm">Ce que vous avez construit — et pourquoi</div>
+      <p>À un moment de votre histoire, vous avez appris que l'amour ne venait pas naturellement — qu'il se méritait. Peut-être que les personnes qui comptaient pour vous n'étaient pas constantes. Peut-être qu'être vous-même avait un coût relationnel. Votre nature authentique a alors créé une stratégie de survie relationnelle : s'adapter, s'effacer, donner plus que l'autre n'en demande — pour ne jamais ris</p>
+      <div class="z5-src">Source : ECR-R · Fraley, Waller & Brennan, 2000</div>
     </div>
-  </div>
-  <div class="chroma"></div>
-</div>
-
-<!-- ══ PAGE 2 — L'ESPOIR ET L'ACTION ══ -->
-<div class="page">
-  <div class="bande-p2"></div>
-  <div class="entete">
-    <div class="eh-g">
-      <div class="eh-fam">REV · Activation · Étape VOIR</div>
-      <div class="eh-nom">Masque <span>Vert</span> · <span style="color:var(--or);font-style:italic">Ce qui est en vous</span></div>
-      <div class="eh-peur">La force libérée derrière le rejet et l'abandon</div>
+    <div class="z6">
+      <div class="z6-t">Mission de la semaine · Étape EXPLORER</div>
+      <p>L'étape EXPLORER est centrale pour vous : identifier le conflit entre la part qui a besoin des autres pour se sentir en sécurité, et celle qui a besoin d'elle-même — sans sacrifier l'une pour l'autre.</p>
+      <div class="z6-d">5 minutes par jour · 7 jours</div>
     </div>
-    <div class="eh-d">
-      <div class="eh-logo">V.A.L.E.U.R<sup>©</sup></div>
-      <div class="eh-code">REV-V-00 · p.2/2</div>
+    <div class="z7">
+      <div class="slabel" style="margin:0 0 3mm">Votre espace</div>
+      <span class="z7q">Ce que j'ai reconnu en lisant cette fiche :</span>
+      <div class="reglures"><div class="rl"></div><div class="rl"></div><div class="rl"></div></div>
+      <span class="z7q">La force que j'aperçois derrière ce masque :</span>
+      <div class="reglures"><div class="rl"></div><div class="rl"></div><div class="rl"></div></div>
     </div>
-  </div>
-  <div class="corps">
-    <div class="force">
-      <div class="force-titre">Ce qui dort derrière ce masque</div>
-      <p>Sous ce masque vit quelqu'un d'une générosité profonde, d'une capacité de connexion rare, d'une sensibilité relationnelle qui est un don — pas un défaut. Quand ce masque s'assouplira, vous retrouverez la capacité d'aimer et de vous lier sans vous perdre. D'être pleinement présent·e à l'autre, ET à vous-même. Des relations où vous existerez vraiment — pas seulement comme ce que l'autre a besoin que vous soyez.</p>
-    </div>
-    <div class="fi" style="margin-top:5mm"></div>
-    <div class="slbl">Votre mission cette semaine — 3 défis VOIR</div>
-    <div class="intro-voir">Observer sans juger, depuis le fauteuil du spectateur. La conscience précède le changement.</div>
-    <div class="defis-wrap"><div class="defi">
-  <div class="defi-num">1</div>
-  <div class="defi-titre">Observer les oui non voulus</div>
-  <div class="defi-texte">Repérez la prochaine fois que vous dites oui alors que votre première réaction intérieure était non.</div>
-  <div class="defi-note">Notez&nbsp;: contexte, ce que vous avez ressenti dans le corps au moment du oui. Ne changez rien encore.</div>
-  <div class="reponse-wrap">
-    <div class="rl-label">Ce que j'ai observé</div>
-    <div class="rl"></div>
-    <div class="rl"></div>
-  </div>
-</div><div class="defi">
-  <div class="defi-num">2</div>
-  <div class="defi-titre">Nommer le masque en temps réel</div>
-  <div class="defi-texte">Après avoir dit oui contre votre envie&nbsp;: <em>« Mon masque Vert vient de décider à ma place. »</em></div>
-  <div class="defi-note">Pas de culpabilité. Pas de rétractation. Juste nommer ce qui s'est passé.</div>
-  <div class="reponse-wrap">
-    <div class="rl-label">Ce que j'ai observé</div>
-    <div class="rl"></div>
-    <div class="rl"></div>
-  </div>
-</div><div class="defi">
-  <div class="defi-num">3</div>
-  <div class="defi-titre">Repérer l'antenne relationnelle</div>
-  <div class="defi-texte">Pendant 3 jours, observez combien de fois vous ajustez votre comportement ou opinion selon l'humeur perçue de l'autre.</div>
-  <div class="defi-note">Listez les situations. La conscience de l'antenne est le premier pas vers le choix.</div>
-  <div class="reponse-wrap">
-    <div class="rl-label">Ce que j'ai observé</div>
-    <div class="rl"></div>
-    <div class="rl"></div>
-  </div>
-</div></div>
     <div class="spc"></div>
     <div class="z9">
       <span class="z9-lab">Prochaine étape</span>
       <span class="z9-arr">→</span>
-      <span class="z9-txt"><a href="REV-B-00.html">Masque Bleu · La peur de l'impuissance et de la perte de maîtrise</a></span>
+      <span class="z9-txt">Masque Bleu — La peur de l'impuissance et de la perte de maîtrise</span>
     </div>
   </div>
   <div class="chroma"></div>
 </div>
-
-</body></html>
+</body>
+</html>
