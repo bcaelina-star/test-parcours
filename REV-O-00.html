@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>REV-O-00 · Masque Orange · V.A.L.E.U.R©</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--M:#C4581F;--or:#C9A84C;--or-bd:rgba(201,168,76,.35);--or-bg:rgba(201,168,76,.1);
+  --ch:linear-gradient(90deg,#B5312A,#C4581F,#B8930A,#2D7A4F,#1D5F8A,#5C3280,#7A3594);--mch:linear-gradient(90deg,#C4581F,#C9A84C);
+  --fond:#FFF;--cr:#FAF8F4;--cr2:#F4F0E8;--tx:#1A1714;--tx2:#4A4138;--tx3:#8C8278;--fi:#DDD8CF;
+  --fs:'Cormorant Garamond',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+@media print{@page{size:A4;margin:0}body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{page-break-after:always}.page:last-child{page-break-after:avoid}}
+body{background:#E5E1D9;font-family:var(--fb);font-weight:300;color:var(--tx);-webkit-font-smoothing:antialiased}
+.page{width:210mm;min-height:297mm;margin:6mm auto;background:var(--fond);display:flex;flex-direction:column;box-shadow:0 3px 32px rgba(0,0,0,.16)}
+.bande{height:3mm;flex-shrink:0;background:var(--M)}
+.bande-p2{height:3mm;flex-shrink:0;background:var(--mch)}
+.entete{flex-shrink:0;height:22mm;padding:0 13mm;display:flex;align-items:center;justify-content:space-between;border-bottom:.5pt solid var(--fi)}
+.eh-g{display:flex;flex-direction:column;gap:2px}
+.eh-fam{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--tx3)}
+.eh-nom{font-family:var(--fs);font-size:17pt;font-weight:400;color:var(--tx);line-height:1;letter-spacing:-.3px}
+.eh-nom span{color:var(--M);font-style:italic}
+.eh-peur{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx3)}
+.eh-d{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.eh-logo{font-family:var(--fs);font-size:10pt;font-weight:600;letter-spacing:3px;color:var(--or);text-transform:uppercase}
+.eh-logo sup{font-size:6pt;vertical-align:super}
+.eh-code{font-size:7pt;letter-spacing:2px;text-transform:uppercase;color:var(--M);border:1pt solid var(--M);padding:2px 7px;opacity:.75}
+.corps{flex:1;display:flex;flex-direction:column;padding:0 13mm;min-height:0}
+.spc{flex:1}
+.fi{height:.5pt;background:var(--fi);flex-shrink:0}
+.slbl{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--M);margin:4.5mm 0 2.5mm;flex-shrink:0}
+.accroche{flex-shrink:0;background:var(--cr);margin:5mm -13mm 0;padding:5mm 13mm;border-left:2.5pt solid var(--M)}
+.accroche p{font-family:var(--fs);font-size:10.5pt;font-style:italic;font-weight:300;color:var(--tx);line-height:1.65}
+.accroche p em{font-style:normal;color:var(--M);font-weight:400}
+.accroche p strong{font-style:normal;font-weight:500;color:var(--tx)}
+.voix{flex-shrink:0;margin:3.5mm 0;padding:3mm 8mm;background:rgba(0,0,0,.02);border-left:1.5pt dashed var(--fi)}
+.voix p{font-family:var(--fs);font-size:9.5pt;font-style:italic;color:var(--tx2);line-height:1.6}
+.construction p{font-size:8.5pt;font-weight:300;color:var(--tx2);line-height:1.7;flex-shrink:0}
+.beh-grid{display:flex;flex-direction:column;flex-shrink:0}
+.beh{font-size:8pt;font-weight:300;color:var(--tx2);line-height:1.6;padding:1.5mm 0 1.5mm 8mm;position:relative;border-bottom:.5pt solid var(--fi)}
+.beh:last-child{border-bottom:none}
+.beh::before{content:'›';position:absolute;left:1mm;color:var(--M);font-size:10pt;line-height:1.4}
+.couts{flex-shrink:0}
+.cout{font-size:8pt;font-weight:300;color:var(--tx2);line-height:1.6;padding:1.5mm 0 1.5mm 8mm;position:relative;border-bottom:.5pt solid var(--fi)}
+.cout:last-child{border-bottom:none}
+.cout::before{content:'—';position:absolute;left:0;color:var(--tx3)}
+.force{flex-shrink:0;background:linear-gradient(135deg,rgba(201,168,76,.08),rgba(201,168,76,.03));border-left:2.5pt solid var(--or);margin:5mm -13mm 0;padding:5mm 13mm}
+.force-titre{font-size:6.5pt;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--or);margin-bottom:3mm}
+.force p{font-family:var(--fs);font-size:10pt;font-weight:300;color:var(--tx);line-height:1.65;font-style:italic}
+
+/* ── DÉFIS VOIR — espacement strict et homogène ── */
+.defis-wrap{display:flex;flex-direction:column;flex-shrink:0;margin-top:2mm}
+.defi{
+  display:grid;
+  grid-template-columns:10mm 1fr;
+  grid-template-rows:auto auto auto;
+  column-gap:5mm;
+  padding:3.5mm 0;
+  border-bottom:.5pt solid var(--fi);
+  flex-shrink:0;
+}
+.defi:last-child{border-bottom:none}
+.defi-num{
+  grid-column:1;grid-row:1/4;
+  font-family:var(--fs);font-size:22pt;font-weight:300;color:var(--M);
+  line-height:1;padding-top:1mm;
+  opacity:.55;
+}
+.defi-titre{
+  grid-column:2;grid-row:1;
+  font-size:8.5pt;font-weight:500;color:var(--tx);
+  padding-bottom:1.5mm;
+}
+.defi-texte{
+  grid-column:2;grid-row:2;
+  font-size:7.5pt;font-weight:300;color:var(--tx2);line-height:1.6;
+  padding-bottom:1.5mm;
+}
+.defi-texte em{font-style:italic;color:var(--tx)}
+.defi-note{
+  grid-column:2;grid-row:3;
+  font-size:7.5pt;font-weight:300;color:var(--tx3);
+  font-style:italic;line-height:1.5;
+  padding-bottom:2mm;
+}
+/* Lignes de réponse — hauteur et largeur strictement identiques */
+.reponse-wrap{
+  grid-column:2;grid-row:4;
+  display:flex;flex-direction:column;
+  gap:0;
+}
+.defi{grid-template-rows:auto auto auto auto}
+.rl-label{
+  font-size:6.5pt;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--tx3);margin-bottom:1.5mm;margin-top:1mm;
+}
+.rl{
+  height:5.5mm;
+  border-bottom:.5pt solid var(--fi);
+  width:100%;
+  display:block;
+}
+
+.intro-voir{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx3);line-height:1.5;margin-bottom:3mm;flex-shrink:0}
+.z9{flex-shrink:0;padding:2.5mm 13mm;margin:0 -13mm;border-top:.5pt solid var(--fi);display:flex;align-items:center;gap:8px}
+.z9-lab{font-size:6.5pt;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--tx3);flex-shrink:0}
+.z9-arr{font-size:7pt;color:var(--M)}
+.z9-txt{font-family:var(--fs);font-size:8pt;font-style:italic;color:var(--tx2)}
+.z9-txt a{color:var(--M);text-decoration:none}
+.chroma{height:3mm;background:var(--ch);flex-shrink:0}
+</style>
+</head>
+<body>
+
+<!-- ══ PAGE 1 — LE MASQUE ══ -->
+<div class="page">
+  <div class="bande"></div>
+  <div class="entete">
+    <div class="eh-g">
+      <div class="eh-fam">REV · Révélation · Séance 1</div>
+      <div class="eh-nom">Masque <span>Orange</span></div>
+      <div class="eh-peur">La peur de la souffrance et les émotions douloureuses</div>
+    </div>
+    <div class="eh-d">
+      <div class="eh-logo">V.A.L.E.U.R<sup>©</sup></div>
+      <div class="eh-code">REV-O-00 · p.1/2</div>
+    </div>
+  </div>
+  <div class="corps">
+    <div class="accroche"><p>Vous <strong>fonctionnez</strong>. Souvent très bien, même. Vous êtes rationnel·le, efficace, capable de gérer ce que d'autres ne pourraient pas. Ce que personne ne voit : <em>cette solidité vous coûte un vide intérieur permanent.</em><br><br>Vous ne savez pas toujours ce que vous ressentez. Quand quelqu'un pose la question directement — « Et toi, tu vas bien, vraiment ? » — quelque chose se ferme. Vous répondez « oui, ça va ». Et vous y croyez. Parce que l'accès est verrouillé depuis si longtemps que vous avez oublié qu'il l'est.<br><br>Ce n'est pas de la froideur. Ce n'est pas un manque de profondeur. C'est votre nature authentique qui a appris à se protéger en se mettant hors d'atteinte.</p></div>
+    <div class="voix"><p>« Je ne sais pas vraiment ce que je ressens.<br>Je sais que quelque chose ne va pas — mais si j'essaie d'y aller, c'est flou.<br>Autant rester occupé·e. »</p></div>
+    <div class="fi"></div>
+    <div class="slbl">Comment ce masque s'est construit</div>
+    <div class="construction"><p>À un moment de votre histoire, ressentir était trop intense. Trop douloureux. Trop risqué. Peut-être que personne autour de vous ne savait accueillir les émotions. Peut-être qu'une souffrance trop grande a un jour débordé vos capacités. Votre système — intelligent, protecteur — a alors fait quelque chose de logique : il a coupé l'accès. Il a mis un couvercle sur ce qui faisait trop mal.</p></div>
+    <div class="fi"></div>
+    <div class="slbl">Comportements caractéristiques</div>
+    <div class="beh-grid"><div class="beh">Changer de sujet quand les conversations deviennent vraiment intimes</div><div class="beh">Remplir le silence par l'activité, le travail, l'écran — n'importe quoi</div><div class="beh">Prendre soin de tout le monde sauf de vous-même</div><div class="beh">Ne pas savoir ce dont vous avez besoin — ou ne pas oser le formuler</div></div>
+    <div class="fi" style="margin-top:2.5mm"></div>
+    <div class="slbl">Ce que ce masque vous coûte</div>
+    <div class="couts"><div class="cout">Vos relations restent souvent à la surface — vous en avez faim sans savoir comment y aller</div><div class="cout">Un vide diffus lors des moments de silence, que vous remplissez d'activité</div><div class="cout">Vous gérez la vie des autres mieux que votre propre intérieur</div><div class="cout">Des décisions prises depuis la tête — jamais depuis vous-même</div><div class="cout">La fatigue de devoir toujours tenir, toujours fonctionner, sans jamais déposer</div></div>
+    <div class="spc"></div>
+    <div class="z9">
+      <span class="z9-lab">Suite</span>
+      <span class="z9-arr">→</span>
+      <span class="z9-txt">Page 2 · La force derrière votre masque et les 3 premiers défis VOIR</span>
+    </div>
+  </div>
+  <div class="chroma"></div>
+</div>
+
+<!-- ══ PAGE 2 — L'ESPOIR ET L'ACTION ══ -->
+<div class="page">
+  <div class="bande-p2"></div>
+  <div class="entete">
+    <div class="eh-g">
+      <div class="eh-fam">REV · Activation · Étape VOIR</div>
+      <div class="eh-nom">Masque <span>Orange</span> · <span style="color:var(--or);font-style:italic">Ce qui est en vous</span></div>
+      <div class="eh-peur">La force libérée derrière la souffrance et les émotions douloureuses</div>
+    </div>
+    <div class="eh-d">
+      <div class="eh-logo">V.A.L.E.U.R<sup>©</sup></div>
+      <div class="eh-code">REV-O-00 · p.2/2</div>
+    </div>
+  </div>
+  <div class="corps">
+    <div class="force">
+      <div class="force-titre">Ce qui dort derrière ce masque</div>
+      <p>Sous ce masque vit quelqu'un d'une profondeur émotionnelle extraordinaire — précisément parce que la capacité à ressentir est tellement forte qu'elle a dû être contenue. Quand ce masque s'assouplira, vous retrouverez accès à une richesse intérieure que vous avez toujours portée. Des relations d'une vraie profondeur. La capacité d'être pleinement là — corps, émotion, pensée réunis.</p>
+    </div>
+    <div class="fi" style="margin-top:5mm"></div>
+    <div class="slbl">Votre mission cette semaine — 3 défis VOIR</div>
+    <div class="intro-voir">Observer sans juger, depuis le fauteuil du spectateur. La conscience précède le changement.</div>
+    <div class="defis-wrap"><div class="defi">
+  <div class="defi-num">1</div>
+  <div class="defi-titre">Observer les esquives émotionnelles</div>
+  <div class="defi-texte">Repérez la prochaine fois que vous changez de sujet, utilisez l'humour, ou intellectualisez quand la conversation devient intime.</div>
+  <div class="defi-note">Notez&nbsp;: quel était le sujet, qu'est-ce qui a déclenché l'esquive. Sans vous condamner.</div>
+  <div class="reponse-wrap">
+    <div class="rl-label">Ce que j'ai observé</div>
+    <div class="rl"></div>
+    <div class="rl"></div>
+  </div>
+</div><div class="defi">
+  <div class="defi-num">2</div>
+  <div class="defi-titre">Nommer le masque en temps réel</div>
+  <div class="defi-texte">Quand une émotion arrive et que vous l'évitez&nbsp;: <em>« Mon masque Orange vient de changer de sujet. »</em></div>
+  <div class="defi-note">Ne cherchez pas à ressentir davantage. Juste nommer ce qui vient de se passer.</div>
+  <div class="reponse-wrap">
+    <div class="rl-label">Ce que j'ai observé</div>
+    <div class="rl"></div>
+    <div class="rl"></div>
+  </div>
+</div><div class="defi">
+  <div class="defi-num">3</div>
+  <div class="defi-titre">Repérer le remplissage</div>
+  <div class="defi-texte">Pendant 3 jours, observez à quoi vous recourez quand le silence intérieur arrive&nbsp;: écran, travail, service aux autres.</div>
+  <div class="defi-note">Listez sans analyser. La liste est le début de la conscience.</div>
+  <div class="reponse-wrap">
+    <div class="rl-label">Ce que j'ai observé</div>
+    <div class="rl"></div>
+    <div class="rl"></div>
+  </div>
+</div></div>
+    <div class="spc"></div>
+    <div class="z9">
+      <span class="z9-lab">Prochaine étape</span>
+      <span class="z9-arr">→</span>
+      <span class="z9-txt"><a href="REV-J-00.html">Masque Jaune · La peur de l'inconnu et de ce qui ne peut pas être contrôlé</a></span>
+    </div>
+  </div>
+  <div class="chroma"></div>
+</div>
+
+</body></html>
